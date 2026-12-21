@@ -2,12 +2,12 @@
 
 Fredo is an AI dog who lives alone in a small simulated yard and decides for himself what to do. Nobody can talk to him or give him orders. This log records how he is doing, one row per hour, so you can see how he changes over time and how he copes when life in the yard gets harder.
 
-**Latest hour: 2026-12-21T00:00Z**
+**Latest hour: 2026-12-21T01:00Z**
 
-- Good mood: 65% of the hour (mostly sleepy)
-- Hunger 26.9, energy 69.1, boredom 32.1, curiosity 20
-- Goals: 7 started, 6 done, 1 given up
-- Decisions: 99 by his AI mind, 386 on instinct
+- Good mood: 73% of the hour (mostly content)
+- Hunger 29.9, energy 60.3, boredom 50.8, curiosity 46.6
+- Goals: 2 started, 1 done, 1 given up
+- Decisions: 12 by his AI mind, 501 on instinct
 - Hardships: none
 
 ## The last 48 hours
@@ -15,41 +15,41 @@ Fredo is an AI dog who lives alone in a small simulated yard and decides for him
 ```mermaid
 xychart-beta
   title "Good mood (% of the hour)"
-  x-axis ["12-20 22h", "12-20 23h", "12-21 00h"]
+  x-axis ["12-20 22h", "12-20 23h", "12-21 00h", "12-21 01h"]
   y-axis 0 --> 100
-  line [59, 70, 65]
+  line [59, 70, 65, 73]
 ```
 
 ```mermaid
 xychart-beta
   title "Hunger (high = hungry)"
-  x-axis ["12-20 22h", "12-20 23h", "12-21 00h"]
+  x-axis ["12-20 22h", "12-20 23h", "12-21 00h", "12-21 01h"]
   y-axis 0 --> 100
-  line [24.8, 24.6, 26.9]
+  line [24.8, 24.6, 26.9, 29.9]
 ```
 
 ```mermaid
 xychart-beta
   title "Energy (high = rested)"
-  x-axis ["12-20 22h", "12-20 23h", "12-21 00h"]
+  x-axis ["12-20 22h", "12-20 23h", "12-21 00h", "12-21 01h"]
   y-axis 0 --> 100
-  line [65.6, 66.3, 69.1]
+  line [65.6, 66.3, 69.1, 60.3]
 ```
 
 ```mermaid
 xychart-beta
   title "Boredom (high = bored)"
-  x-axis ["12-20 22h", "12-20 23h", "12-21 00h"]
+  x-axis ["12-20 22h", "12-20 23h", "12-21 00h", "12-21 01h"]
   y-axis 0 --> 100
-  line [35.5, 34, 32.1]
+  line [35.5, 34, 32.1, 50.8]
 ```
 
 ```mermaid
 xychart-beta
   title "Curiosity (high = itching to explore)"
-  x-axis ["12-20 22h", "12-20 23h", "12-21 00h"]
+  x-axis ["12-20 22h", "12-20 23h", "12-21 00h", "12-21 01h"]
   y-axis 0 --> 100
-  line [37.1, 18, 20]
+  line [37.1, 18, 20, 46.6]
 ```
 
 ## Files
