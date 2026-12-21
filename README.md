@@ -2,12 +2,12 @@
 
 Fredo is an AI dog who lives alone in a small simulated yard and decides for himself what to do. Nobody can talk to him or give him orders. This log records how he is doing, one row per hour, so you can see how he changes over time and how he copes when life in the yard gets harder.
 
-**Latest hour: 2026-12-21T06:00Z**
+**Latest hour: 2026-12-21T07:00Z**
 
-- Good mood: 70% of the hour (mostly sleepy)
-- Hunger 19, energy 59.7, boredom 49.4, curiosity 39.6
-- Goals: 0 started, 0 done, 0 given up
-- Decisions: 12 by his AI mind, 504 on instinct
+- Good mood: 67% of the hour (mostly curious)
+- Hunger 20, energy 59.3, boredom 36.1, curiosity 33.1
+- Goals: 1 started, 1 done, 0 given up
+- Decisions: 11 by his AI mind, 502 on instinct
 - Hardships: none
 
 ## The last 48 hours
@@ -15,41 +15,41 @@ Fredo is an AI dog who lives alone in a small simulated yard and decides for him
 ```mermaid
 xychart-beta
   title "Good mood (% of the hour)"
-  x-axis ["12-20 22h", "12-20 23h", "12-21 00h", "12-21 01h", "12-21 02h", "12-21 03h", "12-21 04h", "12-21 05h", "12-21 06h"]
+  x-axis ["12-20 22h", "12-20 23h", "12-21 00h", "12-21 01h", "12-21 02h", "12-21 03h", "12-21 04h", "12-21 05h", "12-21 06h", "12-21 07h"]
   y-axis 0 --> 100
-  line [59, 70, 65, 73, 67, 73, 70, 72, 70]
+  line [59, 70, 65, 73, 67, 73, 70, 72, 70, 67]
 ```
 
 ```mermaid
 xychart-beta
   title "Hunger (high = hungry)"
-  x-axis ["12-20 22h", "12-20 23h", "12-21 00h", "12-21 01h", "12-21 02h", "12-21 03h", "12-21 04h", "12-21 05h", "12-21 06h"]
+  x-axis ["12-20 22h", "12-20 23h", "12-21 00h", "12-21 01h", "12-21 02h", "12-21 03h", "12-21 04h", "12-21 05h", "12-21 06h", "12-21 07h"]
   y-axis 0 --> 100
-  line [24.8, 24.6, 26.9, 29.9, 21.8, 23.9, 24.8, 26.6, 19]
+  line [24.8, 24.6, 26.9, 29.9, 21.8, 23.9, 24.8, 26.6, 19, 20]
 ```
 
 ```mermaid
 xychart-beta
   title "Energy (high = rested)"
-  x-axis ["12-20 22h", "12-20 23h", "12-21 00h", "12-21 01h", "12-21 02h", "12-21 03h", "12-21 04h", "12-21 05h", "12-21 06h"]
+  x-axis ["12-20 22h", "12-20 23h", "12-21 00h", "12-21 01h", "12-21 02h", "12-21 03h", "12-21 04h", "12-21 05h", "12-21 06h", "12-21 07h"]
   y-axis 0 --> 100
-  line [65.6, 66.3, 69.1, 60.3, 59.9, 57, 61.5, 59.1, 59.7]
+  line [65.6, 66.3, 69.1, 60.3, 59.9, 57, 61.5, 59.1, 59.7, 59.3]
 ```
 
 ```mermaid
 xychart-beta
   title "Boredom (high = bored)"
-  x-axis ["12-20 22h", "12-20 23h", "12-21 00h", "12-21 01h", "12-21 02h", "12-21 03h", "12-21 04h", "12-21 05h", "12-21 06h"]
+  x-axis ["12-20 22h", "12-20 23h", "12-21 00h", "12-21 01h", "12-21 02h", "12-21 03h", "12-21 04h", "12-21 05h", "12-21 06h", "12-21 07h"]
   y-axis 0 --> 100
-  line [35.5, 34, 32.1, 50.8, 51.3, 49.3, 56.3, 50.2, 49.4]
+  line [35.5, 34, 32.1, 50.8, 51.3, 49.3, 56.3, 50.2, 49.4, 36.1]
 ```
 
 ```mermaid
 xychart-beta
   title "Curiosity (high = itching to explore)"
-  x-axis ["12-20 22h", "12-20 23h", "12-21 00h", "12-21 01h", "12-21 02h", "12-21 03h", "12-21 04h", "12-21 05h", "12-21 06h"]
+  x-axis ["12-20 22h", "12-20 23h", "12-21 00h", "12-21 01h", "12-21 02h", "12-21 03h", "12-21 04h", "12-21 05h", "12-21 06h", "12-21 07h"]
   y-axis 0 --> 100
-  line [37.1, 18, 20, 46.6, 44.3, 45.2, 49.7, 28.6, 39.6]
+  line [37.1, 18, 20, 46.6, 44.3, 45.2, 49.7, 28.6, 39.6, 33.1]
 ```
 
 ## Files
