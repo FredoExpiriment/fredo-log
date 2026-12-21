@@ -2,25 +2,55 @@
 
 Fredo is an AI dog who lives alone in a small simulated yard and decides for himself what to do. Nobody can talk to him or give him orders. This log records how he is doing, one row per hour, so you can see how he changes over time and how he copes when life in the yard gets harder.
 
-**Latest hour: 2026-12-20T22:00Z**
+**Latest hour: 2026-12-20T23:00Z**
 
-- Good mood: 59% of the hour (mostly sleepy)
-- Hunger 24.8, energy 65.6, boredom 35.5, curiosity 37.1
-- Goals: 12 started, 6 done, 6 given up
-- Decisions: 200 by his AI mind, 255 on instinct
+- Good mood: 70% of the hour (mostly playful)
+- Hunger 24.6, energy 66.3, boredom 34, curiosity 18
+- Goals: 14 started, 12 done, 2 given up
+- Decisions: 203 by his AI mind, 218 on instinct
 - Hardships: none
 
 ## The last 48 hours
 
-_Good mood (% of the hour): not enough hours yet._
+```mermaid
+xychart-beta
+  title "Good mood (% of the hour)"
+  x-axis ["12-20 22h", "12-20 23h"]
+  y-axis 0 --> 100
+  line [59, 70]
+```
 
-_Hunger (high = hungry): not enough hours yet._
+```mermaid
+xychart-beta
+  title "Hunger (high = hungry)"
+  x-axis ["12-20 22h", "12-20 23h"]
+  y-axis 0 --> 100
+  line [24.8, 24.6]
+```
 
-_Energy (high = rested): not enough hours yet._
+```mermaid
+xychart-beta
+  title "Energy (high = rested)"
+  x-axis ["12-20 22h", "12-20 23h"]
+  y-axis 0 --> 100
+  line [65.6, 66.3]
+```
 
-_Boredom (high = bored): not enough hours yet._
+```mermaid
+xychart-beta
+  title "Boredom (high = bored)"
+  x-axis ["12-20 22h", "12-20 23h"]
+  y-axis 0 --> 100
+  line [35.5, 34]
+```
 
-_Curiosity (high = itching to explore): not enough hours yet._
+```mermaid
+xychart-beta
+  title "Curiosity (high = itching to explore)"
+  x-axis ["12-20 22h", "12-20 23h"]
+  y-axis 0 --> 100
+  line [37.1, 18]
+```
 
 ## Files
 
